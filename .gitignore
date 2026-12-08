@@ -1,0 +1,7 @@
+# Diagnostic reports and backup snapshots (machine-specific)
+reports/*.html
+reports/*.md
+reports/*.json
+backups/*
+!reports/.gitkeep
+!backups/.gitkeep
